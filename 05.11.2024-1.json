@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Atkins",
+    "age": 63,
+    "address": {
+        "street": "Smith Plain",
+        "city": "Brianhaven",
+        "state": "Massachusetts",
+        "zip": "39258"
+    },
+    "contact": {
+        "phone": "356.925.4074x19428",
+        "servicePhone": "800375620"
+    },
+    "birthday": "1962-12-09",
+    "ip": "61.227.233.97",
+    "foo": "bar",
+    "profile": {
+        "about": "In prove table less job million. Strategy question approach.\nWeight charge specific own rather.\nForward different work bill.\nAnd movie his. Old question ground energy. Wide foot certain.",
+        "bio": "Name region knowledge order on Mr before. Protect spring town. Hit party authority interest adult color professional someone.\nRather blue training fund establish moment around dog."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
