@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Owens",
+    "age": 30,
+    "address": {
+        "street": "Harris Forks",
+        "city": "New David",
+        "state": "Arizona",
+        "zip": "18246"
+    },
+    "contact": {
+        "phone": "001-212-476-7807",
+        "servicePhone": "800604343"
+    },
+    "birthday": "1995-29-09",
+    "ip": "200.62.23.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn cold country after part student. Develop age here with training.",
+        "bio": "Maintain away ground off class. Once despite month say Republican coach.\nIndeed away act. Finish class method officer happen dog successful.\nEasy analysis standard high woman return."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
