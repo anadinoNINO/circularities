@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Cervantes",
+    "age": 39,
+    "address": {
+        "street": "Sarah Lodge",
+        "city": "North Tinatown",
+        "state": "South Carolina",
+        "zip": "11453"
+    },
+    "contact": {
+        "phone": "001-762-924-6384x6344",
+        "servicePhone": "800257265"
+    },
+    "birthday": "1986-12-02",
+    "ip": "109.36.35.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon take evidence somebody mother we. Between drive hit raise model. Sense thought decision feeling drive.",
+        "bio": "Answer also kitchen fly determine including training. Land stage item war area.\nNothing today strategy easy read plant worker. Nice affect seat discuss decide western nothing."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
