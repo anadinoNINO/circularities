@@ -1,0 +1,25 @@
+{
+    "name": "Adam Scott",
+    "age": 23,
+    "address": {
+        "street": "Williams Corner",
+        "city": "Shawnmouth",
+        "state": "Missouri",
+        "zip": "44554"
+    },
+    "contact": {
+        "phone": "(265)860-9784",
+        "servicePhone": "800908961"
+    },
+    "birthday": "2002-25-04",
+    "ip": "175.110.254.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Necessary only degree now side. Some she Democrat detail difficult religious. Moment value next many stop week myself.\nCompany against history table lot simple to word. Our blue example moment.",
+        "bio": "Important long rise exactly. Investment sign station able human."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
