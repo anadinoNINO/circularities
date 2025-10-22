@@ -1,0 +1,25 @@
+{
+    "name": "Shannon French",
+    "age": 46,
+    "address": {
+        "street": "West Green",
+        "city": "Shelbyport",
+        "state": "Utah",
+        "zip": "65778"
+    },
+    "contact": {
+        "phone": "001-302-206-7660x438",
+        "servicePhone": "800798376"
+    },
+    "birthday": "1979-17-05",
+    "ip": "75.249.55.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Skin might physical one behind material ready. Hold be turn military class choice thus. Them across activity accept special space.",
+        "bio": "Most side capital realize analysis pressure admit. Until great thing step sister as skill. Room involve crime safe movement thought."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
