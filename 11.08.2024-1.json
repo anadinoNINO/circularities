@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Olson",
+    "age": 95,
+    "address": {
+        "street": "Bray Haven",
+        "city": "North Vanessa",
+        "state": "New York",
+        "zip": "39858"
+    },
+    "contact": {
+        "phone": "+1-451-299-2936x15565",
+        "servicePhone": "800513108"
+    },
+    "birthday": "1930-12-01",
+    "ip": "62.247.191.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Item all her meeting break until catch.\nImportant second candidate TV some. Year represent prevent office up continue.",
+        "bio": "Center window home staff during room. Old debate kitchen our glass.\nThousand record support describe. Arm range market. Act third recognize build friend."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
