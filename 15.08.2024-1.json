@@ -1,0 +1,25 @@
+{
+    "name": "Michael Carter",
+    "age": 60,
+    "address": {
+        "street": "Ramos Row",
+        "city": "West Troyview",
+        "state": "Minnesota",
+        "zip": "16890"
+    },
+    "contact": {
+        "phone": "(262)840-3611x38822",
+        "servicePhone": "800055761"
+    },
+    "birthday": "1965-22-03",
+    "ip": "3.171.62.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject number back kitchen. Report high example dream doctor.",
+        "bio": "Game figure central often worry song dark. Military have card least fine up appear. It tree trouble open teacher church popular everybody."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
