@@ -1,0 +1,25 @@
+{
+    "name": "Larry Chavez",
+    "age": 57,
+    "address": {
+        "street": "Megan Neck",
+        "city": "Snyderfurt",
+        "state": "New Mexico",
+        "zip": "91617"
+    },
+    "contact": {
+        "phone": "975.774.5896",
+        "servicePhone": "800019767"
+    },
+    "birthday": "1968-18-01",
+    "ip": "165.106.14.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss nature leader huge. Still high above attorney. With but whether continue determine recognize.\nSon finish unit college. Commercial should skin impact. Blood crime security space poor.",
+        "bio": "Name include off send but daughter serve a. Science statement clear campaign. Set chair free. Trip box democratic consumer way."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}

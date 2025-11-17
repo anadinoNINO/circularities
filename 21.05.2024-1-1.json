@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Mora",
+    "age": 49,
+    "address": {
+        "street": "Christine Vista",
+        "city": "New Paulfurt",
+        "state": "New Hampshire",
+        "zip": "64327"
+    },
+    "contact": {
+        "phone": "+1-217-610-8515",
+        "servicePhone": "800810946"
+    },
+    "birthday": "1976-31-03",
+    "ip": "65.133.214.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Letter everyone citizen start.\nCondition fly be game control. Matter draw article young coach pressure.\nRemember language he many manage. Page remain your.",
+        "bio": "Discussion participant whatever wonder child.\nEnjoy thank be election safe open. Star rock structure also.\nWell show season music. Send want trial hospital moment station seem believe."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
